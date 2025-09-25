@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 262 83% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 262 83% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 262 83% 15%;
+    --primary: 262 83% 58%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 262 20% 96%;
+    --secondary-foreground: 262 83% 15%;
+    --muted: 262 20% 96%;
+    --muted-foreground: 262 15% 50%;
+    --accent: 262 83% 90%;
+    --accent-foreground: 262 83% 15%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 262 20% 90%;
+    --input: 262 20% 95%;
+    --ring: 262 83% 58%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 262 83% 8%;
+    --foreground: 262 20% 95%;
+    --card: 262 83% 10%;
+    --card-foreground: 262 20% 95%;
+    --popover: 262 83% 10%;
+    --popover-foreground: 262 20% 95%;
+    --primary: 262 83% 70%;
+    --primary-foreground: 262 83% 8%;
+    --secondary: 262 83% 15%;
+    --secondary-foreground: 262 20% 95%;
+    --muted: 262 83% 15%;
+    --muted-foreground: 262 15% 65%;
+    --accent: 262 83% 20%;
+    --accent-foreground: 262 20% 95%;
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 262 83% 20%;
+    --input: 262 83% 15%;
+    --ring: 262 83% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .purple-gradient {
+    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(262 83% 70%) 100%);
+  }
+  
+  .purple-shadow {
+    box-shadow: 0 10px 25px -5px rgba(139, 92, 246, 0.1), 0 10px 10px -5px rgba(139, 92, 246, 0.04);
+  }
+  
+  .purple-shadow-lg {
+    box-shadow: 0 20px 25px -5px rgba(139, 92, 246, 0.1), 0 10px 10px -5px rgba(139, 92, 246, 0.04), 0 0 0 1px rgba(139, 92, 246, 0.05);
+  }
+  
+  .glass-effect {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+  }
+  
+  .glass-effect-dark {
+    background: rgba(139, 92, 246, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+  }
+}

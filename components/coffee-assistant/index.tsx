@@ -1,0 +1,6 @@
+export { CoffeeAssistant } from "./coffee-assistant"
+export { ChatHeader } from "./chat-header"
+export { ChatMessages } from "./chat-messages"
+export { ChatInput } from "./chat-input"
+export { WelcomeScreen } from "./welcome-screen"
+export { TypingIndicator } from "./typing-indicator"
